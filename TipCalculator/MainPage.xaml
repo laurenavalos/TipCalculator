@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.MainPage" Title="Tip Calculator">
+    <ScrollView>
+        <StackLayout Padding="20 " Spacing="15">
+            <Label Text="Tip Calculator" FontSize="Large" Padding="0, 0, 0, 10"/>
+            <Entry x:Name="txtBill" Placeholder="Enter Bill Amount" Keyboard="Numeric" Margin="0, 0, 0, 10"/>
+            
+            <Button Text="15% Tip" Clicked="Tip15_OnClicked"/>
+            <Button Text="18% Tip" Clicked="Tip18_OnClicked"/>
+            <Button Text="20% Tip" Clicked="Tip20_OnClicked"/>
+       
+            <Label x:Name="lblDisplay" Text="0" HorizontalTextAlignment="Center" FontSize="Title" Padding="0, 20, 0, 0"/>
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
